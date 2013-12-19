@@ -1,12 +1,12 @@
-# Common 
-## Getting github access
+## Common 
+### Getting github access
 `git clone git@github.com:jingle3276/dishesmap_web.git`
 
-# Mac
-## Install Ruby 
-## Install Jshint (version 0.9.1)
+## Mac
+### Install Ruby 
+### Install Jshint (version 0.9.1)
 
-## Setup Environment Variables 
+### Setup Environment Variables 
 export DMWA_HOME=
 
-# Windows (Cygwin)
+## Windows (Cygwin)
