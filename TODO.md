@@ -1,2 +1,7 @@
-1. simple content
-2. simple rake CI command
+### simple content
+* html
+* javascript 
+
+### simple rake CI command
+* apache start, stop 
+* jshint 
