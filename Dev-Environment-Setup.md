@@ -4,7 +4,7 @@
 
 # Mac
 ## Install Ruby 
-## Install Jshint
+## Install Jshint (version 0.9.1)
 
 ## Setup Environment Variables 
 export DMWA_HOME=
