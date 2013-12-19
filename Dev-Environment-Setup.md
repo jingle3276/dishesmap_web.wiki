@@ -1,4 +1,4 @@
-# Getting github access
+## Getting github access
 `git clone git@github.com:jingle3276/dishesmap_web.git`
 # Mac
 ## Install Ruby 
