@@ -17,6 +17,8 @@ hesitation_counter_template.ejs:
 </div>
 ````
 
+
+
 ```javascript
 var renderTemplate = wgen.assess.common.templates.renderTemplate;
 //somecode
