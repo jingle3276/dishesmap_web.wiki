@@ -14,14 +14,14 @@ var renderTemplate = wgen.assess.common.templates.renderTemplate;
 var content = renderTemplate('hesitation_counter_template', {seconds: 3});
 ```
 
-```html
+ ```html
 hesitation_counter_template.ejs:
 <div class="hesitation_counter" style="display:none">
     <% _.each(_.range(1, seconds + 1), function (index) { %>
         <div class="hesitation_counter_tick tick<%= index %>">&nbsp</div>
     % }); %>
 </div>
-````
+ ````
 
 Templates that need to include other templates need javascript classes that extend the Template class. Classes should include a templateId property. The base Template class specifies a render method that renders the template with that id, using itself as the context. This makes functions and properties of the template available from EJS.
 
