@@ -19,10 +19,10 @@ hesitation_counter_template.ejs:
 
 
 
-```javascript
+ ```javascript
 var renderTemplate = wgen.assess.common.templates.renderTemplate;
 //somecode
 var content = renderTemplate('hesitation_counter_template', {seconds: 3});
-```
+ ```
 
 
