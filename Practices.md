@@ -42,3 +42,22 @@ wgen.assess.dibels.templates.DibelsTimedAssessmentHeaderTemplate = Template.exte
     }
 });
 ```
+
+```html
+<div class="assessment_header page_header">
+    <div class="buttons">
+        <div class="ticks_container"><%= hesitationCounter() %></div>
+            <div class="timer_container">
+                <%= timer() %>
+            </div>
+            <div class="done_button" style="display:none">
+                <%= wgen.assess.lib.i18n("Done") %>
+            </div>
+        <div class="quit_button"> </div>
+    </div>
+    <div class="header_messages">
+        <div class="mr_say_container"><%= mrSay() %></div>
+        <div class="messages"></div>
+    </div>
+</div>
+```
