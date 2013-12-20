@@ -8,20 +8,20 @@
 ## Templates
 Templates are written in EJS. If a template does not need to include any other templates, it doesn't need a javascript class, and can be rendered directly with the renderTemplate function. renderTemplate takes the template id (which matches its file name) and as an optional second argument, a dictionary of variables that will be accessible when the compiled template is rendered.
 
- ```
+```javascript
+var renderTemplate = wgen.assess.common.templates.renderTemplate;
+//somecode
+var content = renderTemplate('hesitation_counter_template', {seconds: 3});
+```
+
+```html
 hesitation_counter_template.ejs:
 <div class="hesitation_counter" style="display:none">
     <% _.each(_.range(1, seconds + 1), function (index) { %>
         <div class="hesitation_counter_tick tick<%= index %>">&nbsp</div>
     % }); %>
 </div>
- ````
-
-```javascript
-var renderTemplate = wgen.assess.common.templates.renderTemplate;
-//somecode
-var content = renderTemplate('hesitation_counter_template', {seconds: 3});
-```
+````
 
 Templates that need to include other templates need javascript classes that extend the Template class. Classes should include a templateId property. The base Template class specifies a render method that renders the template with that id, using itself as the context. This makes functions and properties of the template available from EJS.
 
