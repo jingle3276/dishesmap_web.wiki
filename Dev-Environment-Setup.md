@@ -6,7 +6,8 @@
 ### Install Ruby 
 ### Install Jshint (version 0.9.1)
 
-### Setup Environment Variables 
+### Setup Environment Variables
+### Setup Virtual Environment 
 export DMWA_HOME=
 
 ## Windows (Cygwin)
