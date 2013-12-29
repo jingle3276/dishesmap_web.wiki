@@ -6,10 +6,13 @@
 ### Install Ruby 
 ### Install Jshint (version 0.9.1)
 
-### Setup Environment Variables
+
 ### Setup Virtual Environment 
 Install Virtual Environment Wrapper 
 mkvirtualenv dmwa -a [PROJECT_FULL_PATH]
 http://virtualenvwrapper.readthedocs.org/en/latest/command_ref.html
+Setup DMWA_HOME environment variable: in 
+put this line in the postactivate 
+export DMWA_HOME=/Users/yzhao/dev/workspaces/workspace_dishesmap/dishesmap_web
 
 ## Windows (Cygwin)
