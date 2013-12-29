@@ -8,6 +8,8 @@
 
 ### Setup Environment Variables
 ### Setup Virtual Environment 
-export DMWA_HOME=
+Install Virtual Environment Wrapper 
+mkvirtualenv dmwa -a [PROJECT_FULL_PATH]
+http://virtualenvwrapper.readthedocs.org/en/latest/command_ref.html
 
 ## Windows (Cygwin)
