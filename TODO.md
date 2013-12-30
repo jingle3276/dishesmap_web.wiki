@@ -11,7 +11,7 @@ circle-content: git, helper, version, doc etc
 
 ### MVC 
 model and view sample
-separated template
+separated template (ejs file)
 controller
 
 ### bootstrap 
