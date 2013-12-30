@@ -8,3 +8,13 @@
 
 ### advanced rake commands
 circle-content: git, helper, version, doc etc 
+
+### MVC 
+model and view sample
+separated template
+controller
+
+### bootstrap 
+
+
+
