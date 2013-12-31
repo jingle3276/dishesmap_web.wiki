@@ -18,10 +18,10 @@ controller
 
 
 ### test 
-qunit
-karma
-selenium
-or phantomJS http://net.tutsplus.com/tutorials/javascript-ajax/testing-javascript-with-phantomjs/
+* qunit
+* karma
+* selenium
+* phantomJS http://net.tutsplus.com/tutorials/javascript-ajax/testing-javascript-with-phantomjs/
 
 
 
