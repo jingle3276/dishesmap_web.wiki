@@ -17,4 +17,12 @@ controller
 ### bootstrap 
 
 
+### test 
+qunit
+karma
+selenium
+or phantomJS http://net.tutsplus.com/tutorials/javascript-ajax/testing-javascript-with-phantomjs/
+
+
+
 
