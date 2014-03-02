@@ -16,6 +16,7 @@
 `export DMWA_HOME=/Users/yzhao/dev/workspaces/workspace_dishesmap/dishesmap_web`
 
 ## Windows (Cygwin)
-* Setup Python 2.7
-* 
+* Install Python 2.7
+* Download easy_install script: https://bitbucket.org/pypa/setuptools/raw/bootstrap/ez_setup.py
+* run ez_setup.py pip
 
