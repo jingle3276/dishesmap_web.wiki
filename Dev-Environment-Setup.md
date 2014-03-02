@@ -16,3 +16,6 @@
 `export DMWA_HOME=/Users/yzhao/dev/workspaces/workspace_dishesmap/dishesmap_web`
 
 ## Windows (Cygwin)
+* Setup Python 2.7
+* 
+
