@@ -17,6 +17,9 @@
 
 ## Windows (Cygwin)
 * Install Python 2.7
-* Download easy_install script: https://bitbucket.org/pypa/setuptools/raw/bootstrap/ez_setup.py
-* run ez_setup.py pip
+* Install pip
+** Download easy_install script: https://bitbucket.org/pypa/setuptools/raw/bootstrap/ez_setup.py
+* easy_install pip
+* easy_install virtualenv
+* easy_install virtualenvwrapper
 
