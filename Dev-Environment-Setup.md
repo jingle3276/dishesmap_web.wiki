@@ -16,10 +16,11 @@
 `export DMWA_HOME=/Users/yzhao/dev/workspaces/workspace_dishesmap/dishesmap_web`
 
 ## Windows (Cygwin)
-* Install Python 2.7
-* Install pip
-* * Download easy_install script: https://bitbucket.org/pypa/setuptools/raw/bootstrap/ez_setup.py
+* Install Cygwin
+* install Python 2.7
+* Download easy_install script: https://bitbucket.org/pypa/setuptools/raw/bootstrap/ez_setup.py
 * easy_install pip
+* Note: If pip it not working(show no output), need to libuuid-devel from Cygwin setup
 * easy_install virtualenv
 * easy_install virtualenvwrapper
 
