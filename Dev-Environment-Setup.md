@@ -25,5 +25,5 @@
 * pip virtualenvwrapper
 * Setup a new virutal env: mkvirtualenv [-a project_path] ENVNAME
 * Follow Mac Setup Virtual Environment
-* [Download](http://apache.petsads.us//httpd/binaries/win32/httpd-2.2.25-win32-x86-no_ssl.msi) and Install Apache 2.2 
+* [Download](http://apache.petsads.us//httpd/binaries/win32/httpd-2.2.25-win32-x86-openssl-0.9.8y.msi) and Install Apache 2.2 
 
