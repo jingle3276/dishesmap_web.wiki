@@ -24,3 +24,4 @@
 * pip virtualenv
 * pip virtualenvwrapper
 * Setup a new virutal env: mkvirtualenv [-a project_path] ENVNAME
+* Follow Mac Setup Virtual Environment
