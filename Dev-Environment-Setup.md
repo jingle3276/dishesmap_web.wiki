@@ -20,7 +20,7 @@
 * install Python 2.7
 * Download easy_install script: https://bitbucket.org/pypa/setuptools/raw/bootstrap/ez_setup.py
 * easy_install pip
-* Note: If pip it not working(show no output), need to libuuid-devel from Cygwin setup
+* Note: If pip it not working(show no output), need to installlibuuid-devel from Cygwin setup
 * pip virtualenv
 * pip virtualenvwrapper
-
+* Setup a new virutal env: mkvirtualenv [-a project_path] ENVNAME
