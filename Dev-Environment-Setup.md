@@ -28,6 +28,6 @@
 (Skype binds port 80 which may cause apache failed to start. If getting such issue, close Skype) 
 http://stackoverflow.com/questions/3482616/apache-installation-on-windows-7
 * Install nodejs(npm): http://nodejs.org/download/
-* Fix npm: dos2unix /cygdrive/c/Program\ Files\ \(x86\)/nodejs/npm
+* Fix npm(in admin mode cygwin): dos2unix /cygdrive/c/Program\ Files\ \(x86\)/nodejs/npm
 * phantomjs: http://phantomjs.org/download.html 
 extract the zip and copy the phantom.exe file inside it to cygwin's bin directory (c:/cygwin/bin e.g.)
