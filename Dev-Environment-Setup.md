@@ -29,5 +29,6 @@
 http://stackoverflow.com/questions/3482616/apache-installation-on-windows-7
 * Install nodejs(npm): http://nodejs.org/download/
 * Fix npm(in admin mode cygwin): dos2unix /cygdrive/c/Program\ Files\ \(x86\)/nodejs/npm
+* Install jshint v2.4.4: npm install jshint -g
 * phantomjs: http://phantomjs.org/download.html 
 extract the zip and copy the phantom.exe file inside it to cygwin's bin directory (c:/cygwin/bin e.g.)
