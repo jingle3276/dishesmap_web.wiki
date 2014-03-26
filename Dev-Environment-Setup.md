@@ -3,7 +3,7 @@
 `git clone git@github.com:jingle3276/dishesmap_web.git`
 
 ## Mac
-### Install Ruby 
+### Install Ruby ()
 ### Install Jshint (version 0.9.1)
 
 
@@ -28,4 +28,6 @@
 * [Download](http://apache.petsads.us//httpd/binaries/win32/httpd-2.2.25-win32-x86-openssl-0.9.8y.msi) and Install Apache 2.2
 (Skype binds port 80 which may cause apache failed to start. If getting such issue, close Skype) 
 http://stackoverflow.com/questions/3482616/apache-installation-on-windows-7
-
+* Install Ruby (from cygwin setup install ruby, ruby-rake, ruby-json)
+* phantomjs: http://phantomjs.org/download.html 
+extract the zip and copy the phantom.exe file inside it to cygwin's bin directory (c:/cygwin/bin e.g.)
