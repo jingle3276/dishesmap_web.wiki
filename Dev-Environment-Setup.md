@@ -16,8 +16,7 @@
 `export DMWA_HOME=/Users/yzhao/dev/workspaces/workspace_dishesmap/dishesmap_web`
 
 ## Windows (Cygwin)
-* Install Cygwin
-* install Python 2.7
+* Install Cygwin: ruby, ruby-rake, ruby-json, dos2unix, python2.7
 * Download easy_install script: https://bitbucket.org/pypa/setuptools/raw/bootstrap/ez_setup.py
 * easy_install pip
 * Note: If pip it not working(show no output), need to installlibuuid-devel from Cygwin setup
@@ -28,6 +27,5 @@
 * [Download](http://apache.petsads.us//httpd/binaries/win32/httpd-2.2.25-win32-x86-openssl-0.9.8y.msi) and Install Apache 2.2
 (Skype binds port 80 which may cause apache failed to start. If getting such issue, close Skype) 
 http://stackoverflow.com/questions/3482616/apache-installation-on-windows-7
-* Install Ruby (from cygwin setup install ruby, ruby-rake, ruby-json)
 * phantomjs: http://phantomjs.org/download.html 
 extract the zip and copy the phantom.exe file inside it to cygwin's bin directory (c:/cygwin/bin e.g.)
