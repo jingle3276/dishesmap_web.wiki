@@ -16,7 +16,7 @@
 `export DMWA_HOME=/Users/yzhao/dev/workspaces/workspace_dishesmap/dishesmap_web`
 
 ## Windows (Cygwin)
-* Install Cygwin: ruby, ruby-rake, ruby-json, dos2unix, python2.7
+* Install Cygwin: ruby, ruby-rake, ruby-json, dos2unix, python2.7, cygserver, apache2
 * Download easy_install script: https://bitbucket.org/pypa/setuptools/raw/bootstrap/ez_setup.py
 * easy_install pip
 * Note: If pip it not working(show no output), need to installlibuuid-devel from Cygwin setup
