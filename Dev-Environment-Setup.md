@@ -38,5 +38,5 @@ check here for details.https://github.com/ariya/phantomjs/issues/10845
 refer: http://mail-archives.apache.org/mod_mbox/httpd-users/200509.mbox/%3C20050921001023.83114.qmail@web51715.mail.yahoo.com%3E
 http://www.beaconhill.com/solutions/kb/cygwin/apache-cygwin-setup.html
 * Install apache2 (from cygwin setup)
-/usr/sbin/apachectl2 start
+/usr/sbin/apachectl2 start (note: apache2 need the cygserver to start )
 * Setup a log folder for apache: 
