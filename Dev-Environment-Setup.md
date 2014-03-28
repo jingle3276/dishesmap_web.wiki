@@ -34,3 +34,8 @@ http://stackoverflow.com/questions/3482616/apache-installation-on-windows-7
 extract the zip and copy the phantom.exe file inside it to cygwin's bin directory (c:/cygwin/bin e.g.)
 * note: on windows 7 and duo graphic system (intel and nvdia) phantomjs 1.9.1 hangs. To fix it, Go to phantomjs.exe folder, Right click on the icon of phantomjs.exe and in the submenu of run with graphic processor select change default graphics processor, In the opened program, select again the phantomjs programm from the list (or browse to it) and set the nvidia graphics processor as the default processor to run it. 
 check here for details.https://github.com/ariya/phantomjs/issues/10845
+* install cygserver: start cygwin as Administrator; Type in: cygserver-config; When it's finished, start the service :net start cygserver
+refer: http://mail-archives.apache.org/mod_mbox/httpd-users/200509.mbox/%3C20050921001023.83114.qmail@web51715.mail.yahoo.com%3E
+http://www.beaconhill.com/solutions/kb/cygwin/apache-cygwin-setup.html
+* Install apache2 (from cygwin setup)
+/usr/sbin/apachectl2 start
