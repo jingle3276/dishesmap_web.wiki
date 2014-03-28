@@ -39,3 +39,4 @@ refer: http://mail-archives.apache.org/mod_mbox/httpd-users/200509.mbox/%3C20050
 http://www.beaconhill.com/solutions/kb/cygwin/apache-cygwin-setup.html
 * Install apache2 (from cygwin setup)
 /usr/sbin/apachectl2 start
+* Setup a log folder for apache: 
