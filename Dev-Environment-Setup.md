@@ -41,4 +41,4 @@ http://www.beaconhill.com/solutions/kb/cygwin/apache-cygwin-setup.html
 * Install apache2 (from cygwin setup)
 `/usr/sbin/apachectl2 start` (note: apache2 need the cygserver to start )
 * Setup a log folder for apache: `mkdir -p /opt/wz/log/dmwa/`
-* Troubleshooting: In cygwin env when starting apache, if got this error `/usr/sbin/apachectl2: line 78:  7312 Segmentation fault (core dumped) $HTTPD $ARGV` please restart cygserver `net start cygserver` 
+* Troubleshooting: In cygwin env when starting apache, if got this error `/usr/sbin/apachectl2: line 78:  7312 Segmentation fault (core dumped) $HTTPD $ARGV` please restart cygserver `net stop cygserver ; net start cygserver` in cygwin administrator mode 
