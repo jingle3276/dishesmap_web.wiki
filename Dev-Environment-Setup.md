@@ -20,7 +20,7 @@ TODO Improve the readability of this page
 * Install Cygwin: `ruby, ruby-rake, ruby-json, dos2unix, python2.7, cygserver, apache2`
 * Download easy_install script: https://bitbucket.org/pypa/setuptools/raw/bootstrap/ez_setup.py
 * `easy_install pip`
-* Note: If pip it not working(show no output), need to installlibuuid-devel from Cygwin setup
+* Note: If pip it not working(show no output), need to install libuuid-devel and binutils from Cygwin setup
 * `pip virtualenv`
 * `pip virtualenvwrapper`
 * Setup a new virutal env: `mkvirtualenv [-a project_path] ENVNAME`
