@@ -5,8 +5,17 @@ TODO Improve the readability of this page
 `git clone git@github.com:jingle3276/dishesmap_web.git`
 
 ## Mac
-### Install Ruby ()
-### Install Jshint (version 0.9.1)
+### Install Homebrew 
+### brew update
+### brew install node 
+### npm install -g jshint
+### brew instsall phantomjs
+### brew install python 
+### pip install virtualenv
+### pip install virtualenvwrapper
+
+
+
 
 ### Setup Virtual Environment 
 * Install Virtual Environment Wrapper 
