@@ -1,7 +1,6 @@
 
 ## Common Steps
-### Getting github access
-`git clone git@github.com:jingle3276/dishesmap_web.git`
+* `git clone git@github.com:jingle3276/dishesmap_web.git`
 
 ## Mac
 * Install Homebrew 
