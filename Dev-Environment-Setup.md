@@ -7,20 +7,23 @@
     * `brew update`
 - Install Node.js
     * `brew install node`
-* `npm install -g jshint`
-* brew instsall phantomjs
-* brew install python 
-* pip install virtualenv
-* pip install virtualenvwrapper
-* sudo npm install -g cordova
-
-* Setup Virtual Environment 
-** Install Virtual Environment Wrapper 
-  http://virtualenvwrapper.readthedocs.org/en/latest/command_ref.html
-** mkvirtualenv dmwa -a [PROJECT_FULL_PATH]
-* Setup DMWA_HOME environment variable
-* put this line in the postactivate 
-`export DMWA_HOME=/Users/yzhao/dev/workspaces/workspace_dishesmap/dishesmap_web`
+- Install jshint
+    * `npm install -g jshint`
+- Install phantomjs
+    * brew instsall phantomjs
+- Install python2.7
+    * brew install python
+- Install python virtual environment tools 
+    * pip install virtualenv
+    * pip install virtualenvwrapper
+- Setup Virtual Environment
+    * mkvirtualenv dmwa -a [PROJECT_FULL_PATH]
+    * put this line in the postactivate `export DMWA_HOME=[PATH_TO_YOUR_WORKSPACE]/dishesmap_web`
+    * now run `workon dmwa`. should be able to enter the working dir and $DMWA_HOME should be set.  
+- Install cordova 
+    * sudo npm install -g cordova
+- Install Android SDK
+    * https://developer.android.com/sdk/installing/index.html?pkg=tools 
 
 ## Windows (Cygwin)
 * Install Cygwin
