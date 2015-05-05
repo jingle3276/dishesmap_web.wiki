@@ -10,18 +10,18 @@
 - Install jshint
     * `npm install -g jshint`
 - Install phantomjs
-    * brew instsall phantomjs
+    * `brew instsall phantomjs`
 - Install python2.7
-    * brew install python
+    * `brew install python`
 - Install python virtual environment tools 
-    * pip install virtualenv
-    * pip install virtualenvwrapper
+    * `pip install virtualenv`
+    * `pip install virtualenvwrapper`
 - Setup Virtual Environment
     * mkvirtualenv dmwa -a [PROJECT_FULL_PATH]
     * put this line in the postactivate `export DMWA_HOME=[PATH_TO_YOUR_WORKSPACE]/dishesmap_web`
     * now run `workon dmwa`. should be able to enter the working dir and $DMWA_HOME should be set.  
 - Install cordova 
-    * sudo npm install -g cordova
+    * `sudo npm install -g cordova`
 - Install Android SDK
     * https://developer.android.com/sdk/installing/index.html?pkg=tools 
 
