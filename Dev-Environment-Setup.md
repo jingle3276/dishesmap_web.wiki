@@ -1,4 +1,3 @@
-TODO Improve the readability of this page
 
 ## Common 
 ### Getting github access
@@ -13,7 +12,8 @@ TODO Improve the readability of this page
 ### brew install python 
 ### pip install virtualenv
 ### pip install virtualenvwrapper
-
+### Install Cordova CLI
+#### sudo npm install -g cordova
 
 
 
