@@ -31,6 +31,8 @@
     * Follow https://developer.android.com/sdk/installing/index.html?pkg=tools
 - Setup Cordova with android sdk
     * follow http://cordova.apache.org/docs/en/2.5.0/guide_getting-started_android_index.md.html
+- Setup Node modules
+    * `rake setup:node_modules`
 
 ## Windows (Cygwin)
 * Install Cygwin
