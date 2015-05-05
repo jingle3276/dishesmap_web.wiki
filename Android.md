@@ -8,3 +8,7 @@
     * `cd ANDROID_SDK_HOME/extras/intel/Hardware_Accelerated_Execution_Manager/`
     * `chmod 755 silent_install.sh`
     * `sudo ./silent_install.sh`
+
+- Mock geolocation in emulator
+    * telnet localhost 5554
+    * geo fix -73.880130 40.752792
