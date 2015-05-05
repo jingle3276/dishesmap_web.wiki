@@ -12,19 +12,18 @@
     * `npm install -g jshint`
 - Install phantomjs
     * `brew instsall phantomjs`
-- Install python2.7
+- Install python and pip
     * `brew install python`
-    * note: this also installed pip
 - Install python virtual environment tools 
     * `pip install virtualenv`
     * `pip install virtualenvwrapper`
 - Setup Virtual Environment
     * Add three lines to your shell startup file (.bashrc, .profile, etc.) to set the location where the virtual               environments should live
-        * `export WORKON_HOME=$HOME/.virtualenvs`
-          `export PROJECT_HOME=$HOME/Devel`
-          `source /usr/local/bin/virtualenvwrapper.sh`
-    * `mkvirtualenv dmwa -a [PROJECT_FULL_PATH]`
+        * `export WORKON_HOME=$HOME/dev/.virtualenvs`  
+          `export PROJECT_HOME=$HOME/dev/workspaces`  
+          `source /usr/local/bin/virtualenvwrapper.sh` 
     * put this line in the postactivate `export DMWA_HOME=[PATH_TO_YOUR_WORKSPACE]/dishesmap_web`
+    * `mkvirtualenv dmwa -a [PROJECT_FULL_PATH]`
     * now run `workon dmwa`. should be able to enter the working dir and $DMWA_HOME should be set.  
 - Install cordova 
     * `sudo npm install -g cordova`
