@@ -29,6 +29,7 @@
     * `sudo npm install -g cordova`
 - Install Android SDK
     * Follow https://developer.android.com/sdk/installing/index.html?pkg=tools
+    * Verify that you can run android from terminal
 - Setup Cordova with android sdk
     * follow http://cordova.apache.org/docs/en/2.5.0/guide_getting-started_android_index.md.html
 - Setup Node modules
