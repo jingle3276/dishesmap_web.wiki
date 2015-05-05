@@ -28,7 +28,9 @@
 - Install cordova 
     * `sudo npm install -g cordova`
 - Install Android SDK
-    * https://developer.android.com/sdk/installing/index.html?pkg=tools 
+    * Follow https://developer.android.com/sdk/installing/index.html?pkg=tools
+- Setup Cordova with android sdk
+    * follow http://cordova.apache.org/docs/en/2.5.0/guide_getting-started_android_index.md.html
 
 ## Windows (Cygwin)
 * Install Cygwin
