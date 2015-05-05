@@ -17,7 +17,7 @@
     * `pip install virtualenv`
     * `pip install virtualenvwrapper`
 - Setup Virtual Environment
-    * mkvirtualenv dmwa -a [PROJECT_FULL_PATH]
+    * `mkvirtualenv dmwa -a [PROJECT_FULL_PATH]`
     * put this line in the postactivate `export DMWA_HOME=[PATH_TO_YOUR_WORKSPACE]/dishesmap_web`
     * now run `workon dmwa`. should be able to enter the working dir and $DMWA_HOME should be set.  
 - Install cordova 
