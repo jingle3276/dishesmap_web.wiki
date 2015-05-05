@@ -13,6 +13,7 @@
     * `brew instsall phantomjs`
 - Install python2.7
     * `brew install python`
+    * note: this also installed pip
 - Install python virtual environment tools 
     * `pip install virtualenv`
     * `pip install virtualenvwrapper`
