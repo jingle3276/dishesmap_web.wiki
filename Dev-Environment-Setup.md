@@ -1,26 +1,23 @@
 
-## Common 
+## Common Steps
 ### Getting github access
 `git clone git@github.com:jingle3276/dishesmap_web.git`
 
 ## Mac
-### Install Homebrew 
-### brew update
-### brew install node 
-### npm install -g jshint
-### brew instsall phantomjs
-### brew install python 
-### pip install virtualenv
-### pip install virtualenvwrapper
-### Install Cordova CLI
-#### sudo npm install -g cordova
+* Install Homebrew 
+* brew update
+* brew install node 
+* npm install -g jshint
+* brew instsall phantomjs
+* brew install python 
+* pip install virtualenv
+* pip install virtualenvwrapper
+* sudo npm install -g cordova
 
-
-
-### Setup Virtual Environment 
-* Install Virtual Environment Wrapper 
+* Setup Virtual Environment 
+** Install Virtual Environment Wrapper 
   http://virtualenvwrapper.readthedocs.org/en/latest/command_ref.html
-* mkvirtualenv dmwa -a [PROJECT_FULL_PATH]
+** mkvirtualenv dmwa -a [PROJECT_FULL_PATH]
 * Setup DMWA_HOME environment variable
 * put this line in the postactivate 
 `export DMWA_HOME=/Users/yzhao/dev/workspaces/workspace_dishesmap/dishesmap_web`
