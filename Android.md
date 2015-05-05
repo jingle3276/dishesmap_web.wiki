@@ -10,5 +10,5 @@
     * `sudo ./silent_install.sh`
 
 - Mock geolocation in emulator
-    * telnet localhost 5554
-    * geo fix -73.880130 40.752792
+    * `telnet localhost 5554`
+    * `geo fix -73.880130 40.752792`
