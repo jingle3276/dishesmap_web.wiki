@@ -19,6 +19,10 @@
     * `pip install virtualenv`
     * `pip install virtualenvwrapper`
 - Setup Virtual Environment
+    * Add three lines to your shell startup file (.bashrc, .profile, etc.) to set the location where the virtual               environments should live
+        * `export WORKON_HOME=$HOME/.virtualenvs
+           export PROJECT_HOME=$HOME/Devel
+           source /usr/local/bin/virtualenvwrapper.sh`
     * `mkvirtualenv dmwa -a [PROJECT_FULL_PATH]`
     * put this line in the postactivate `export DMWA_HOME=[PATH_TO_YOUR_WORKSPACE]/dishesmap_web`
     * now run `workon dmwa`. should be able to enter the working dir and $DMWA_HOME should be set.  
