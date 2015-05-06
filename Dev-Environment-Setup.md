@@ -8,12 +8,15 @@
     * `brew update`
 - Install Node.js
     * `brew install node`
+    *  v0.10.29
 - Install jshint
     * `npm install -g jshint`
 - Install phantomjs
     * `brew instsall phantomjs`
+    *  version 1.9.7
 - Install python and pip
     * `brew install python`
+    *  version 2.7.7
 - Install python virtual environment tools 
     * `pip install virtualenv`
     * `pip install virtualenvwrapper`
