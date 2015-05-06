@@ -27,6 +27,7 @@
     * now run `workon dmwa`. should be able to enter the working dir and $DMWA_HOME should be set.  
 - Install cordova 
     * `sudo npm install -g cordova`
+    *  Install Cordova 4.2.0
 - Install Android SDK
     * Follow https://developer.android.com/sdk/installing/index.html?pkg=tools
     * Verify that you can run android from terminal
