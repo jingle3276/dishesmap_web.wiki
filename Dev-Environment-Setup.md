@@ -26,7 +26,7 @@
     * `mkvirtualenv dmwa -a [PROJECT_FULL_PATH]`
     * now run `workon dmwa`. should be able to enter the working dir and $DMWA_HOME should be set.  
 - Install cordova 
-    * `sudo npm install -g cordova`
+    * `sudo npm install -g cordova@4.2.0`
     *  Install Cordova 4.2.0
 - Install Android SDK
     * Follow https://developer.android.com/sdk/installing/index.html?pkg=tools
