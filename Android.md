@@ -12,3 +12,7 @@
     * `telnet localhost 5554`
     * `geo fix -73.880130 40.752792`
     *  http://www.latlong.net/convert-address-to-lat-long.html
+
+- Deploy apk to a avd image
+    * open android avd manager and start a avd
+    * rake mobile:android:run_device will deploy and open the apk to the opened avd instance 
