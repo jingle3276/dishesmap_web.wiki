@@ -16,3 +16,6 @@
 - Deploy apk to a avd image
     * open android avd manager and start a avd
     * rake mobile:android:run_device will deploy and open the apk to the opened avd instance 
+
+- Keys
+    * http://stackoverflow.com/questions/7628606/how-to-emulate-pressing-home-button-in-android-emulator
