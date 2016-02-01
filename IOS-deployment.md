@@ -6,4 +6,4 @@ Currently, adding of the icon file set is done manually in xcode. Need to automa
 
 update 2-1-2016: 
 No need to migrate to asset. 
-May need to replace icon 120*120, which is not provided by default cordova compile. 
+May need to replace icon** 120*120**, which is not provided by default cordova compile. 
